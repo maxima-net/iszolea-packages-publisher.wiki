@@ -1,15 +1,20 @@
 1. Commit all changes in a package (do not update version manually in files);
-
+![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/repo-before-pulishing.png)
 ***
 
 2. Open the iszolea packages publisher app;
 3. Select the package you want to publish;
 4. Select new version;
 5. Click the 'Publish, please' button;
-
+![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/app-before-publishing.png)
 ***
 
 6. The app will perform the following steps:
 7. The files project files (csproj for NuGet or package.json for npm packages) will be updated with a new version;
-8. The new commit in git repository will be created with changes (see 3.1) and with a version tag;
+8. The new commit in git repository will be created with these changes and with a version tag;
 9. The package will be built and pushed to the NuGet or npm repository;
+![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/repo-after-publishing.png)
+***
+
+10. This view will be displayed after publishing when you will be able to close it or reject (cancel) operations 7-9; 
+![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/app-after-pulishing.png)
