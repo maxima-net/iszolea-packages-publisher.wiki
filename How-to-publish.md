@@ -16,5 +16,5 @@
 ![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/repo-after-publishing.png)
 ***
 
-10. This view will be displayed after publishing when you will be able to close it or reject (cancel) operations 7-9; 
+10. This view will be displayed after publishing where you will be able to close it or to reject (cancel) operations 7-9; 
 ![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/app-after-pulishing.png)
