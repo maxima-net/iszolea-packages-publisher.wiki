@@ -11,8 +11,8 @@
 
 6. The app will perform the following steps:
 7. The files project files (csproj for NuGet or package.json for npm packages) will be updated with a new version;
-8. The new commit in git repository will be created with these changes and with a version tag;
-9. The package will be built and pushed to the NuGet or npm repository;
+8. The package will be built and pushed to the NuGet or npm repository;
+9. The new commit in git repository will be created with these changes and with a version tag; Then you can push this commit to a remote branch;
 ![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/repo-after-publishing.png)
 ***
 
