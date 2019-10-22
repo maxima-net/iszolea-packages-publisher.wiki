@@ -1,4 +1,4 @@
-1. Commit all changes in a package (do not update version in files manually. This is our job);
+1. Commit all changes in a package repo (do not update version in files manually. This is our job);
 ![](https://github.com/maxima-net/iszolea-packages-publisher/blob/master/media/how-to-publish/repo-before-pulishing.png)
 ***
 
